@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.texas-royalty-brokers</groupId>
+  <artifactId>texas-royalty-calc</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+  <name>texas-royalty-calc</name>
+  <description>Net revenue interest and royalty estimate helpers for Texas mineral owners, by Texas Royalty Brokers.</description>
+  <url>https://texasroyaltybrokers.com/</url>
+  <licenses>
+    <license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url></license>
+  </licenses>
+  <developers>
+    <developer><id>texasroyaltybrokers</id><name>Texas Royalty Brokers</name><email>ericw@texasroyaltybrokers.com</email><organization>Texas Royalty Brokers</organization><organizationUrl>https://texasroyaltybrokers.com/</organizationUrl></developer>
+  </developers>
+  <scm>
+    <url>https://github.com/texas-royalty-brokers/texas-royalty-calc-java</url>
+    <connection>scm:git:https://github.com/texas-royalty-brokers/texas-royalty-calc-java.git</connection>
+  </scm>
+  <properties><maven.compiler.release>8</maven.compiler.release></properties>
+</project>
