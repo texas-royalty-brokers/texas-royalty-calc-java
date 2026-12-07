@@ -1,0 +1,7 @@
+{
+  "name": "texas-royalty-calc",
+  "description": "NRI and royalty estimate helpers for Texas mineral owners, by Texas Royalty Brokers",
+  "sidebar": [
+    { "group": "Guide", "pages": [ { "title": "Overview", "href": "/" } ] }
+  ]
+}
